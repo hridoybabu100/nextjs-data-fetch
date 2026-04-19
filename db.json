@@ -1,0 +1,114 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "brand": "Sony",
+      "price": 200,
+      "category": "Electronics",
+      "stock": 25,
+      "rating": 4.5,
+      "image": "https://i.ibb.co/3k9YJkM/headphone.jpg",
+      "description": "High-quality wireless headphones with noise cancellation."
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch Series 7",
+      "brand": "Apple",
+      "price": 399,
+      "category": "Wearable",
+      "stock": 15,
+      "rating": 4.7,
+      "image": "https://i.ibb.co/9pQ0JkC/smartwatch.jpg",
+      "description": "Advanced smartwatch with fitness tracking and health monitoring."
+    },
+    {
+      "id": 3,
+      "name": "Gaming Mouse RGB",
+      "brand": "Logitech",
+      "price": 59,
+      "category": "Accessories",
+      "stock": 40,
+      "rating": 4.3,
+      "image": "https://i.ibb.co/2Y0yXkF/mouse.jpg",
+      "description": "Ergonomic gaming mouse with customizable RGB lighting."
+    },
+    {
+      "id": 4,
+      "name": "Mechanical Keyboard",
+      "brand": "Corsair",
+      "price": 150,
+      "category": "Accessories",
+      "stock": 20,
+      "rating": 4.6,
+      "image": "https://i.ibb.co/fYk8QfW/keyboard.jpg",
+      "description": "Durable mechanical keyboard with fast response switches."
+    },
+    {
+      "id": 5,
+      "name": "4K Ultra HD Monitor",
+      "brand": "Samsung",
+      "price": 350,
+      "category": "Electronics",
+      "stock": 10,
+      "rating": 4.4,
+      "image": "https://i.ibb.co/1qX1K8v/monitor.jpg",
+      "description": "Crystal clear 4K display with vibrant colors."
+    },
+    {
+      "id": 6,
+      "name": "Portable Power Bank 20000mAh",
+      "brand": "Anker",
+      "price": 45,
+      "category": "Electronics",
+      "stock": 50,
+      "rating": 4.5,
+      "image": "https://i.ibb.co/7YcW5bL/powerbank.jpg",
+      "description": "High capacity power bank for fast charging devices."
+    },
+    {
+      "id": 7,
+      "name": "DSLR Camera",
+      "brand": "Canon",
+      "price": 850,
+      "category": "Photography",
+      "stock": 8,
+      "rating": 4.8,
+      "image": "https://i.ibb.co/ZfK4mYh/camera.jpg",
+      "description": "Professional DSLR camera for high-quality photography."
+    },
+    {
+      "id": 8,
+      "name": "Bluetooth Speaker",
+      "brand": "JBL",
+      "price": 75,
+      "category": "Audio",
+      "stock": 30,
+      "rating": 4.4,
+      "image": "https://i.ibb.co/6yXwX6p/speaker.jpg",
+      "description": "Portable speaker with powerful bass and clear sound."
+    },
+    {
+      "id": 9,
+      "name": "Laptop Backpack",
+      "brand": "Dell",
+      "price": 35,
+      "category": "Bags",
+      "stock": 60,
+      "rating": 4.2,
+      "image": "https://i.ibb.co/zr4Z2Jb/backpack.jpg",
+      "description": "Durable backpack with multiple compartments for laptops."
+    },
+    {
+      "id": 10,
+      "name": "Fitness Tracker Band",
+      "brand": "Xiaomi",
+      "price": 50,
+      "category": "Wearable",
+      "stock": 45,
+      "rating": 4.3,
+      "image": "https://i.ibb.co/Kb7n5Xv/fitnessband.jpg",
+      "description": "Track your daily activity, steps, and heart rate."
+    }
+  ]
+}
